@@ -1,0 +1,17 @@
+{
+    "name": "nv-wabblog_01",
+    "version": "1.0.0",
+    "description": "nodejs vuejs webblog server (backend)",
+    "license": "ISC",
+    "author": "Thanawat khukaset",
+    "type": "commonjs",
+    "main": "src\\app.js",
+    "scripts": {
+        "start": "nodemon src/app.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^5.2.1"
+    }
+}
